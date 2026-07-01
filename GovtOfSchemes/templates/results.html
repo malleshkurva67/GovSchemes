@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Govt Schemes Navigator - Stage 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Dashboard Header Actions -->
+        <div class="header-actions">
+            <button id="openAuthBtn" class="action-fab auth-btn-fab" title="Login / Signup">
+                <i data-lucide="log-in"></i>
+            </button>
+            <button id="openProfileBtn" class="action-fab profile-btn-fab" title="Profile Details">
+                <i data-lucide="user-cog"></i>
+            </button>
+        </div>
+
+        <!-- 1. Left Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h1>Scheme<span>IQ</span></h1>
+            </div>
+
+            <button id="newChatBtn" class="new-chat-btn">
+                <i data-lucide="plus"></i> New Search Session
+            </button>
+
+            <div class="sidebar-section">
+                <h3>Language</h3>
+                <select id="langSelect">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="te">Telugu</option>
+                </select>
+            </div>
+
+            <div class="sidebar-section history-section">
+                <h3>Search History</h3>
+                <div id="searchHistoryContainer" class="history-scroll">
+                    <ul id="searchHistory"></ul>
+                </div>
+                <button id="clearHistoryBtn" class="clear-btn">
+                    <i data-lucide="trash-2"></i> Clear History
+                </button>
+            </div>
+
+            <div class="sidebar-section filters-section">
+                <h3>Quick Filters</h3>
+                <div class="filter-group">
+                    <select id="filterCategory">
+                        <option value="">All Categories</option>
+                        <option value="Agriculture">Agriculture</option>
+                        <option value="Education">Education</option>
+                        <option value="Health">Health</option>
+                        <option value="Women">Women</option>
+                        <option value="Housing">Housing</option>
+                        <option value="Finance">Finance</option>
+                        <option value="Employment">Employment/Skill</option>
+                        <option value="Senior Citizen">Senior Citizen</option>
+                    </select>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 2. Center Panel (Results Mode) -->
+        <main class="center-panel" style="overflow-y: auto; padding: 2rem;">
+            <div class="results-header" style="margin-bottom: 2rem;">
+                <h2>Recommended Schemes</h2>
+                <p style="color: var(--text-muted);">{{ message }}</p>
+                <a href="/" class="auth-btn" style="display: inline-flex; margin-top: 1rem; text-decoration: none;">
+                    <i data-lucide="arrow-left"></i>
+                    <span>Back to Search</span>
+                </a>
+            </div>
+
+            <div class="result-block">
+                {% if recommendations %}
+                    {% for scheme in recommendations %}
+                    <div class="scheme-card fade-in-card" onclick="fetchDetails('{{ scheme.scheme_name|replace("'", "\\'") }}')">
+                        <div class="category-badge">{{ scheme.category }} | {{ scheme.state }}</div>
+                        <h3 style="font-size:1.1rem;margin-bottom:0.5rem">{{ scheme.scheme_name }}</h3>
+                        <p style="font-size:0.85rem;color:var(--text-muted)">{{ scheme.short_description }}</p>
+                        {% if scheme.score %}
+                        <p style="font-size:0.8rem;color:var(--accent-blue);margin-top:0.5rem"><strong>Score:</strong> {{ scheme.score }}</p>
+                        {% endif %}
+                        <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem"><strong>Beneficiary:</strong> {{ scheme.beneficiary }}</p>
+                        <div class="btn-view-card">View Full Details <i data-lucide="chevron-right"></i></div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="system-message">
+                        <div class="message-content">
+                            <p>No schemes found matching your profile. Try adjusting your details.</p>
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </main>
+
+        <!-- 3. Right Panel -->
+        <section class="right-panel" id="detailPanel">
+            <div class="details-placeholder">
+                <div class="placeholder-icon"><i data-lucide="book-open"></i></div>
+                <p>Select a scheme to view full details</p>
+            </div>
+
+            <div id="detailContent" class="hidden">
+                <div class="detail-header">
+                    <h2 id="detailTitle"></h2>
+                    <div id="detailCategory" class="detail-badge"></div>
+                </div>
+
+                <div class="detail-body">
+                    <section class="info-section">
+                        <h4><i data-lucide="target"></i> Objective</h4>
+                        <p id="detailObjective"></p>
+                    </section>
+
+                    <div class="info-grid secondary-info">
+                        <div class="info-item">
+                            <label>Income Limit</label>
+                            <span id="detailIncome"></span>
+                        </div>
+                        <div class="info-item">
+                            <label>Age Limit</label>
+                            <span id="detailAge"></span>
+                        </div>
+                        <div class="info-item">
+                            <label>Gender</label>
+                            <span id="detailGender"></span>
+                        </div>
+                        <div class="info-item">
+                            <label>Apply Mode</label>
+                            <span id="detailMode"></span>
+                        </div>
+                    </div>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="gift"></i> Benefits</h4>
+                        <div id="detailBenefits" class="list-content"></div>
+                    </section>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="user-check"></i> Eligibility</h4>
+                        <div id="detailEligibility" class="list-content"></div>
+                    </section>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="file-text"></i> Required Documents</h4>
+                        <div id="detailDocs" class="list-content"></div>
+                    </section>
+
+                    <section class="info-section highlight">
+                        <h4><i data-lucide="list-checks"></i> Application Process</h4>
+                        <div id="detailProcess" class="list-content steps"></div>
+                    </section>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="alert-triangle"></i> Exclusions</h4>
+                        <div id="detailExclusions" class="list-content"></div>
+                    </section>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="help-circle"></i> FAQs</h4>
+                        <div id="detailFaqs" class="list-content"></div>
+                    </section>
+
+                    <section class="info-section">
+                        <h4><i data-lucide="link"></i> Sources & References</h4>
+                        <div id="detailSources" class="list-content links"></div>
+                    </section>
+
+                    <div class="info-footer">
+                        <div class="contact-card">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <label>Official Helpline</label>
+                                <strong id="detailHelpline"></strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-actions">
+                    <div class="action-label">Apply Through:</div>
+                    <div class="action-buttons">
+                        <a id="btnWebsite" href="javascript:void(0)" class="action-btn primary">
+                            <i data-lucide="external-link"></i> Website
+                        </a>
+                        <a id="btnUmang" href="javascript:void(0)" class="action-btn">
+                            <i data-lucide="smartphone"></i> UMANG
+                        </a>
+                        <a id="btnCSC" href="javascript:void(0)" class="action-btn">
+                            <i data-lucide="home"></i> CSC
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Auth Modal Overlay -->
+    <div id="authModal" class="modal-overlay hidden">
+        <div class="auth-card">
+            <button id="closeModalBtn" class="close-modal-btn">
+                <i data-lucide="x"></i>
+            </button>
+
+            <div class="auth-header">
+                <div class="logo">
+                    <h1>Scheme<span>IQ</span></h1>
+                </div>
+                <p id="authSubtitle">Welcome back! Please enter your details.</p>
+            </div>
+
+            <div class="auth-tabs">
+                <button id="loginTab" class="tab-btn active">Login</button>
+                <button id="signupTab" class="tab-btn">Sign Up</button>
+                <div class="tab-indicator"></div>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm" class="auth-form active">
+                <div class="input-group">
+                    <label for="loginIdentifier">Username or Phone Number</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="user"></i>
+                        <input type="text" id="loginIdentifier" placeholder="Enter username or phone">
+                    </div>
+                    <span class="error-msg" id="loginIdentifierError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="loginPassword">Password</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="lock"></i>
+                        <input type="password" id="loginPassword" placeholder="••••••••">
+                        <button type="button" class="toggle-password" data-target="loginPassword">
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                    <span class="error-msg" id="loginPasswordError"></span>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="auth-btn">
+                    <span>Login</span>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </form>
+
+            <!-- Signup Form -->
+            <form id="signupForm" class="auth-form">
+                <div class="input-group">
+                    <label for="signupUsername">Username</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="user"></i>
+                        <input type="text" id="signupUsername" placeholder="Choose a username">
+                    </div>
+                    <span class="error-msg" id="signupUsernameError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="signupPhone">Phone Number</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="phone"></i>
+                        <input type="tel" id="signupPhone" placeholder="+91 XXXXX XXXXX">
+                    </div>
+                    <span class="error-msg" id="signupPhoneError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="signupPassword">Password</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="lock"></i>
+                        <input type="password" id="signupPassword" placeholder="Create a password">
+                        <button type="button" class="toggle-password" data-target="signupPassword">
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                    <span class="error-msg" id="signupPasswordError"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="signupConfirmPassword">Confirm Password</label>
+                    <div class="input-wrapper">
+                        <i data-lucide="shield-check"></i>
+                        <input type="password" id="signupConfirmPassword" placeholder="Repeat your password">
+                        <button type="button" class="toggle-password" data-target="signupConfirmPassword">
+                            <i data-lucide="eye"></i>
+                        </button>
+                    </div>
+                    <span class="error-msg" id="signupConfirmPasswordError"></span>
+                </div>
+
+                <button type="submit" class="auth-btn">
+                    <span>Create Account</span>
+                    <i data-lucide="user-plus"></i>
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                <p id="footerText">Don't have an account? <a href="#" id="switchSignup">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Completion Modal -->
+    <div id="profileModal" class="modal-overlay hidden">
+        <div class="auth-card profile-card">
+            <div class="auth-header">
+                <div class="logo">
+                    <h1>Complete<span>Profile</span></h1>
+                </div>
+                <p>Help us find the best schemes for you.</p>
+            </div>
+
+            <form id="profileForm" class="profile-form" method="POST" action="/recommend">
+                <div class="profile-grid">
+                    <!-- Column 1 -->
+                    <div class="form-column">
+                        <div class="input-group">
+                            <label for="profName">Full Name *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user"></i>
+                                <input type="text" id="profName" name="name" placeholder="Enter your full name">
+                            </div>
+                            <span class="error-msg" id="profNameError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profAge">Age *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="calendar"></i>
+                                <input type="number" id="profAge" name="age" placeholder="Your age">
+                            </div>
+                            <span class="error-msg" id="profAgeError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profGender">Gender *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="user-plus"></i>
+                                <select id="profGender" name="gender">
+                                    <option value="">Select Gender</option>
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <span class="error-msg" id="profGenderError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profPhone">Phone Number *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="phone"></i>
+                                <input type="tel" id="profPhone" name="phone" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                            <span class="error-msg" id="profPhoneError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profAddress">Address *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="home"></i>
+                                <input type="text" id="profAddress" name="address" placeholder="Home address">
+                            </div>
+                            <span class="error-msg" id="profAddressError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profDistrict">District *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="map"></i>
+                                <input type="text" id="profDistrict" name="district" placeholder="Your district">
+                            </div>
+                            <span class="error-msg" id="profDistrictError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profAadhaar">Aadhaar Number (Optional)</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="credit-card"></i>
+                                <input type="text" id="profAadhaar" name="aadhaar" placeholder="12-digit number">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profCategory">Category / Caste (Optional)</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="tag"></i>
+                                <select id="profCategory" name="category">
+                                    <option value="">Select Category</option>
+                                    <option value="General">General</option>
+                                    <option value="OBC">OBC</option>
+                                    <option value="SC">SC</option>
+                                    <option value="ST">ST</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div class="form-column">
+                        <div class="input-group">
+                            <label for="profState">State *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="map-pin"></i>
+                                <select id="profState" name="state">
+                                    <option value="">Select State</option>
+                                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                    <option value="Telangana">Telangana</option>
+                                    <option value="Karnataka">Karnataka</option>
+                                    <option value="Maharashtra">Maharashtra</option>
+                                    <option value="Delhi">Delhi</option>
+                                    <!-- Simplified list for demo -->
+                                </select>
+                            </div>
+                            <span class="error-msg" id="profStateError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profOccupation">Occupation *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="briefcase"></i>
+                                <select id="profOccupation" name="occupation">
+                                    <option value="">Select Occupation</option>
+                                    <option value="Farmer">Farmer</option>
+                                    <option value="Student">Student</option>
+                                    <option value="Self-Employed">Self-Employed</option>
+                                    <option value="Private Service">Private Service</option>
+                                    <option value="Public Service">Public Service</option>
+                                    <option value="Unemployed">Unemployed</option>
+                                </select>
+                            </div>
+                            <span class="error-msg" id="profOccupationError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profIncome">Annual Income *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="indian-rupee"></i>
+                                <input type="number" id="profIncome" name="income" placeholder="e.g. 50000">
+                            </div>
+                            <span class="error-msg" id="profIncomeError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profLand">Land Ownership / Area *</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="mountain"></i>
+                                <input type="text" id="profLand" name="land" placeholder="e.g. 2 Acres or None">
+                            </div>
+                            <span class="error-msg" id="profLandError"></span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profFamily">Family Size (Optional)</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="users"></i>
+                                <input type="number" id="profFamily" name="family" placeholder="Number of members">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="profDisability">Disability Status (Optional)</label>
+                            <div class="input-wrapper">
+                                <i data-lucide="shield"></i>
+                                <select id="profDisability" name="disability">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-spacer" style="flex:1"></div>
+
+                        <button type="submit" class="auth-btn" style="width:100%; margin-top:2rem;">
+                            <span>Find Schemes</span>
+                            <i data-lucide="search"></i>
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

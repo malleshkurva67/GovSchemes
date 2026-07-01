@@ -1,0 +1,2572 @@
+{
+    "schemes": [
+        {
+            "scheme_name": "PM Kisan Samman Nidhi",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "Small and Marginal Farmers",
+            "keywords": "pm kisan, income support, farmer 6000, installment, agriculture fund",
+            "short_description": "Direct income support of \u20b96,000 per year to landholding farmer families.",
+            "objective": "To supplement the financial needs of farmers for procuring agricultural inputs and ensuring proper crop health.",
+            "benefits": [
+                "Financial support of \u20b96,000 per year in 3 installments.",
+                "Direct Benefit Transfer (DBT) ensures no middleman.",
+                "Covers all landholding farmer families.",
+                "Easy access to credit via Kisan Credit Card linkage."
+            ],
+            "eligibility": [
+                "Landholding farmer families with cultivable land in their names."
+            ],
+            "exclusions": [
+                "Institutional landholders",
+                "government employees",
+                "professionals (doctors",
+                "lawyers)",
+                "and income tax payers."
+            ],
+            "documents_required": [
+                "Aadhaar Card",
+                "Bank Account Details",
+                "Land Ownership Proof (Pattadar Passbook)",
+                "Aadhaar-linked mobile number."
+            ],
+            "application_process": "Step 1: Visit the official PM-Kisan portal (pmkisan.gov.in).\nStep 2: Click on 'New Farmer Registration' and enter Aadhaar details.\nStep 3: Select state and fill 'Rural' or 'Urban' farmer registration form.\nStep 4: Enter Land details (Survey Number, Khasra Number) and owner name.\nStep 5: Link your Aadhaar-seeded Bank Account for payment.\nStep 6: Submit and wait for verification by state revenue officials.",
+            "faqs": [
+                {
+                    "q": "Is there a land limit?",
+                    "a": "Initially 2 hectares, but now extended to all landholding families."
+                },
+                {
+                    "q": "Whom to contact if installment is not received?",
+                    "a": "Contact the local Patwari or use PM-Kisan grievance portal."
+                }
+            ],
+            "important_dates": "1st installment: April-July; 2nd: Aug-Nov; 3rd: Dec-March.",
+            "helpline": "155261 / 1800-115-526",
+            "official_website": "https://pmkisan.gov.in/",
+            "income_limit": "None (but tax payers excluded)",
+            "age_limit": "None",
+            "gender_restrictions": "None",
+            "application_mode": "Online & Offline",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmkisan.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "Kisan Credit Card (KCC)",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "All Farmers (Owners/Tenants)",
+            "keywords": "kcc, agriculture loan, low interest credit, kisan card, farm credit",
+            "short_description": "Timely and adequate credit support to farmers for cultivation and other needs.",
+            "objective": "To provide adequate and timely credit support from the banking system under a single window.",
+            "benefits": [
+                "Short term credit for crops",
+                "post-harvest costs",
+                "and animal husbandry at 4% effective interest (after subvention)."
+            ],
+            "eligibility": [
+                "Owner cultivators",
+                "tenant farmers",
+                "oral lessees",
+                "sharecroppers",
+                "and Self Help Groups."
+            ],
+            "exclusions": [
+                "Wilful defaulters of previous loans."
+            ],
+            "documents_required": [
+                "ID Proof",
+                "Address Proof",
+                "Land Record Documents",
+                "Passport size photographs."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: What is the card validity? A: 5 years with annual review.",
+            "important_dates": "Renewable every year based on crop performance.",
+            "helpline": "1800-180-1551",
+            "official_website": "https://www.myscheme.gov.in/schemes/kcc",
+            "application_mode": "Offline",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.myscheme.gov.in/schemes/kcc"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "Rythu Bandhu",
+            "category": "Agriculture",
+            "state": "Telangana",
+            "beneficiary": "Landowning Farmers",
+            "keywords": "telangana farmer, investment support, rythu bandhu, ts agriculture",
+            "short_description": "Investment support of \u20b95,000 per acre per season to Telangana farmers.",
+            "objective": "To provide investment support for agriculture and horticulture crops by way of a grant.",
+            "benefits": [
+                "\u20b95",
+                "000 per acre per season (Kharif/Rabi)",
+                "totaling \u20b910",
+                "000 per year per acre."
+            ],
+            "eligibility": [
+                "Resident landholding farmers of Telangana state."
+            ],
+            "exclusions": [
+                "Tenant farmers and commercial landholdings."
+            ],
+            "documents_required": [
+                "Pattadar Passbook",
+                "Aadhaar Card",
+                "Bank Account details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Is there a land cap? A: No, benefit is per acre.",
+            "important_dates": "Dispersed in June and December each year.",
+            "helpline": "1800-425-1660",
+            "official_website": "https://rythubandhu.telangana.gov.in/",
+            "state_specific_notes": "Only applicable within Telangana state borders.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://rythubandhu.telangana.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "YSR Rythu Bharosa",
+            "category": "Agriculture",
+            "state": "Andhra Pradesh",
+            "beneficiary": "Farmers & Tenant Farmers",
+            "keywords": "andhra farmer, rythu bharosa, ap agriculture, investment grant",
+            "short_description": "Annual financial assistance of \u20b913,500 to AP farmers including tenant farmers.",
+            "objective": "To provide investment support and ensure income security for small, marginal, and tenant farmers.",
+            "benefits": [
+                "\u20b913",
+                "500 per year (includes \u20b96",
+                "000 from PM-Kisan) paid in three installments."
+            ],
+            "eligibility": [
+                "Permanent residents of AP",
+                "landless tenant farmers from SC/ST/BC categories also eligible."
+            ],
+            "exclusions": [
+                "Institutional landholders and government pensioners."
+            ],
+            "documents_required": [
+                "Adangal/1B records",
+                "Aadhaar-linked Bank Account",
+                "Rice Card."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "helpline": "1902",
+            "official_website": "https://rythubharosa.ap.gov.in/",
+            "state_specific_notes": "Special focus on supporting tenant cultivators.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://rythubharosa.ap.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "PM Fasal Bima Yojana",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "All Farmers",
+            "keywords": "crop insurance, fasal bima, crop loss protection, disaster relief",
+            "short_description": "Comprehensive insurance coverage against crop loss due to natural calamities.",
+            "objective": "To provide insurance coverage and financial support to farmers in the event of failure of any of the notified crops.",
+            "benefits": [
+                "Low premium (2% Kharif",
+                "1.5% Rabi)",
+                "fast claim settlement through technology."
+            ],
+            "eligibility": [
+                "All farmers growing notified crops in notified areas",
+                "including sharecroppers."
+            ],
+            "documents_required": [
+                "Land records",
+                "Sowing certificate",
+                "Bank passbook",
+                "ID proof."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Is it mandatory? A: Voluntary for all farmers now.",
+            "official_website": "https://pmfby.gov.in/",
+            "application_mode": "Online & Offline",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmfby.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Soil Health Card Scheme",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "All Farmers",
+            "keywords": "soil test, fertilizer recommendation, agriculture science, soil nutrients",
+            "short_description": "Provides nutrient status of soil and recommendation on fertilizer dosage.",
+            "objective": "To help farmers improve productivity through wise use of fertilizers based on soil health tests.",
+            "benefits": [
+                "Field-specific report of soil nutrients and tailored fertilizer advice for 6 crops."
+            ],
+            "eligibility": [
+                "All farmers in the country."
+            ],
+            "documents_required": [
+                "Aadhaar Card",
+                "Mobile Number."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://soilhealth.dac.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://soilhealth.dac.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Krishi Sinchai Yojana",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "Farmers with Cultivable Land",
+            "keywords": "irrigation, drip irrigation, water conservation, more crop per drop",
+            "short_description": "Grants for irrigation infrastructure and efficient water management.",
+            "objective": "To achieve convergence of investment in irrigation at the field level and expand cultivable area.",
+            "benefits": [
+                "Subsidies for micro-irrigation systems (drip/sprinkler) and watershed development."
+            ],
+            "eligibility": [
+                "Farmers",
+                "members of SHGs",
+                "and cooperative societies."
+            ],
+            "documents_required": [
+                "Land documents",
+                "Aadhaar",
+                "Bank Details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://pmksy.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmksy.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "e-NAM",
+            "category": "Agriculture",
+            "state": "National",
+            "beneficiary": "Farmers, Traders, FPOs",
+            "keywords": "agriculture market, online trading, mandi, price discovery",
+            "short_description": "Online trading platform for agricultural commodities in India.",
+            "objective": "To create a unified national market for agricultural commodities.",
+            "benefits": [
+                "Better price discovery",
+                "transparent bidding",
+                "and direct payment to farmers."
+            ],
+            "eligibility": [
+                "Farmers registered with APMC mandis."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.enam.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.enam.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Sukanya Samriddhi Yojana",
+            "category": "Women",
+            "state": "National",
+            "beneficiary": "Girl Child (under 10 years)",
+            "keywords": "girl child saving, ssy, higher education fund, small savings",
+            "short_description": "Small deposit scheme for the girl child to secure her future.",
+            "objective": "To ensure the financial security of the girl child for her education and marriage.",
+            "benefits": [
+                "Current interest rate of 8.2% (tax-free).",
+                "Exempt under Section 80C of IT Act.",
+                "Partial withdrawal up to 50% for higher education.",
+                "Secures financial future of the girl child."
+            ],
+            "eligibility": [
+                "Parents of a girl child aged 10 or less."
+            ],
+            "exclusions": [
+                "More than 2 daughters (unless twins/triplets)."
+            ],
+            "documents_required": [
+                "Birth Certificate of Girl Child",
+                "Aadhaar of parent",
+                "Photo."
+            ],
+            "application_process": "Step 1: Visit any Post Office or commercial bank branch.\nStep 2: Fill the SSY Account Opening Form.\nStep 3: Provide Birth Certificate of the girl child (under 10 years).\nStep 4: Submit KYC documents (Aadhaar/PAN) of the parent/guardian.\nStep 5: Deposit a minimum of \u20b9250 to activate the account.\nStep 6: Collect the physical passbook for future transactions.",
+            "faqs": "Q: Minimum deposit? A: \u20b9250 per year.",
+            "official_website": "https://www.nsiindia.gov.in/",
+            "age_limit": "Child < 10 years",
+            "gender_restrictions": "Female Only",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nsiindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "PM Mudra Yojana (for Women)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Women Entrepreneurs",
+            "keywords": "women loan, business startup, mudra, micro finance",
+            "short_description": "Collateral-free loans up to \u20b910 Lakhs for women-led small businesses.",
+            "objective": "To provide funding to the non-corporate, non-farm sector small/micro enterprises.",
+            "benefits": [
+                "No collateral",
+                "low interest",
+                "Shishu (up to 50k)",
+                "Kishore (5L)",
+                "Tarun (10L) categories."
+            ],
+            "eligibility": [
+                "Women aged 18-65 starting or expanding a business."
+            ],
+            "documents_required": [
+                "Business Plan",
+                "ID Proof",
+                "Proof of business address."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.mudra.org.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.mudra.org.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Lakhpati Didi",
+            "category": "Women",
+            "state": "National",
+            "beneficiary": "Rural Women in SHGs",
+            "keywords": "women income, self help group, livelihood training, micro enterprise",
+            "short_description": "Skill development for women to earn at least \u20b91 Lakh per year.",
+            "objective": "To empower 3 crore rural women by providing them with skill-based training and income opportunities.",
+            "benefits": [
+                "Training in drone flying",
+                "plumbing",
+                "LED making",
+                "and financial literacy."
+            ],
+            "eligibility": [
+                "Active members of Self Help Groups (SHGs)."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://daynrlm.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://daynrlm.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Stand-Up India",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Women & SC/ST Entrepreneurs",
+            "keywords": "entrepreneurship, startup loan, greenfield project, women business",
+            "short_description": "Loans for setting up greenfield enterprises by women/SC/ST.",
+            "objective": "To facilitate bank loans between \u20b910 Lakhs and \u20b91 Crore to at least one SC/ST and one woman borrower per bank branch.",
+            "benefits": [
+                "Subsidized interest",
+                "repayment up to 7 years",
+                "composite loan for machinery/capital."
+            ],
+            "eligibility": [
+                "Women or SC/ST individuals aged 18+; must be a new (greenfield) project."
+            ],
+            "documents_required": [
+                "Detailed Project Report (DPR)",
+                "ID Proof",
+                "Address Proof."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.standupmitra.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.standupmitra.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Matru Vandana Yojana",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "Pregnant & Lactating Mothers",
+            "keywords": "maternity benefit, pmmvy, mother health, pregnancy grant",
+            "short_description": "Condition cash transfer for pregnant women and lactating mothers.",
+            "objective": "To provide compensation for wage loss during pregnancy and ensure safe delivery.",
+            "benefits": [
+                "Cash incentive of \u20b95",
+                "000 for the first child (in 3 installments)."
+            ],
+            "eligibility": [
+                "Pregnant/Lactating women for their first living child."
+            ],
+            "exclusions": [
+                "Government employees or those receiving similar benefits."
+            ],
+            "documents_required": [
+                "MCP Card",
+                "Aadhaar",
+                "Bank Details",
+                "Pregnancy Proof."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://pmmvy-cas.nic.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmmvy-cas.nic.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "PM Ujjwala Yojana",
+            "category": "Women",
+            "state": "National",
+            "beneficiary": "BPL Women Households",
+            "keywords": "free gas connection, lpg subsidy, clean fuel, ujjwala",
+            "short_description": "Free LPG connection to women belonging to BPL households.",
+            "objective": "To provide clean cooking fuel to poor households and protect women's health.",
+            "benefits": [
+                "Free first cylinder + stove + connection",
+                "continued subsidy on subsequent refills."
+            ],
+            "eligibility": [
+                "Woman above 18 years from a BPL category household."
+            ],
+            "documents_required": [
+                "Ration Card",
+                "BPL Certificate",
+                "Aadhaar",
+                "Photo."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.pmuy.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.pmuy.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Namo Drone Didi",
+            "category": "Women",
+            "state": "National",
+            "beneficiary": "Women SHG Members",
+            "keywords": "drone pilot, agriculture drones, women skill, tech empowerment",
+            "short_description": "Training rural women to operate drones for agricultural services.",
+            "objective": "To modernize agriculture while providing high-tech livelihoods for rural women.",
+            "benefits": [
+                "15-day drone pilot training and drone kits provided to clusters."
+            ],
+            "eligibility": [
+                "Active women members of selected SHGs."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://pib.gov.in/PressReleasePage.aspx?PRID=1980838",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1980838"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Beti Bachao Beti Padhao",
+            "category": "Women",
+            "state": "National",
+            "beneficiary": "Girl Children",
+            "keywords": "women education, girl survival, bbbp, gender equality",
+            "short_description": "Initiative to prevent female foeticide and ensure girl's education.",
+            "objective": "To improve the child sex ratio and promote education and survival of the girl child.",
+            "benefits": [
+                "Awareness campaigns",
+                "district-level interventions",
+                "and integration with SSY for savings."
+            ],
+            "eligibility": [
+                "All girl children in India."
+            ],
+            "important_dates": "Launched on January 22, 2015.",
+            "official_website": "https://wcd.nic.in/bbbp-schemes",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://wcd.nic.in/bbbp-schemes"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Pre-Matric Scholarship",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "Students (Class 1-10)",
+            "keywords": "school scholarship, pre-matric, minority scholarship, basic education fund",
+            "short_description": "Financial assistance to students from minority/weaker sections in Class 1 to 10.",
+            "objective": "To encourage parents from minority communities to send their school-going children to school and lighten their financial burden.",
+            "benefits": [
+                "Admission fee",
+                "tuition fee",
+                "and maintenance allowance ranging from \u20b9100 to \u20b9600 per month."
+            ],
+            "eligibility": [
+                "Students in Class 1-10 with at least 50% marks in previous exam; family income < \u20b91 Lakh."
+            ],
+            "documents_required": [
+                "Income Certificate",
+                "Caste Certificate",
+                "Marksheet",
+                "Bank Details",
+                "Photo."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Can I apply for two scholarships? A: No, only one scholarship at a time.",
+            "important_dates": "Applications usually open in July and close in October.",
+            "helpline": "0120-6619540",
+            "official_website": "https://scholarships.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://scholarships.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Post-Matric Scholarship",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "College Students (Class 11 - PhD)",
+            "keywords": "college scholarship, higher education fund, post-matric, degree scholarship",
+            "short_description": "Financial aid for higher education from post-matric to PhD level.",
+            "objective": "To provide financial assistance to students belonging to SC/ST/OBC/Minority categories for higher education.",
+            "benefits": [
+                "Covers non-refundable fees",
+                "maintenance allowance",
+                "and book grants."
+            ],
+            "eligibility": [
+                "Students in Class 11-12",
+                "Graduation",
+                "Post-Graduation",
+                "or PhD; family income < \u20b92.5 Lakhs (varies by category)."
+            ],
+            "documents_required": [
+                "Caste/Income Certificate",
+                "Fee Receipt",
+                "Marksheet",
+                "Aadhaar-linked Bank Account."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://scholarships.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://scholarships.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Maulana Azad Scholarship",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "Minority Girl Students",
+            "keywords": "minority scholarship, girl student fund, higher studies for girls, maulana azad",
+            "short_description": "Begum Hazrat Mahal National Scholarship for meritorious minority girls.",
+            "objective": "To support the education of girl students belonging to Minority communities (Muslim, Christian, Sikh, etc.).",
+            "benefits": [
+                "\u20b95",
+                "000 for Class 9 & 10",
+                "\u20b96",
+                "000 for Class 11 & 12 per year."
+            ],
+            "eligibility": [
+                "Girl students from minorities with at least 50% marks; family income < \u20b92 Lakhs."
+            ],
+            "documents_required": [
+                "Income Certificate",
+                "Community Certificate",
+                "Marksheet."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://scholarships.gov.in/",
+            "gender_restrictions": "Female Only",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://scholarships.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Amma Vodi",
+            "category": "Education",
+            "state": "Andhra Pradesh",
+            "beneficiary": "Mothers of School-going Children",
+            "keywords": "ap education, mother fund, jagananna amma vodi, school incentive",
+            "short_description": "\u20b915,000 annual assistance to mothers for their children's education in AP.",
+            "objective": "To encourage mothers to send their children to school and reduce the dropout rate.",
+            "benefits": [
+                "\u20b915",
+                "000 credited directly to the mother's bank account every year."
+            ],
+            "eligibility": [
+                "Mothers from BPL families in Andhra Pradesh with children in Class 1-12; child must have 75% attendance."
+            ],
+            "exclusions": [
+                "Government employees and income tax payers."
+            ],
+            "documents_required": [
+                "Mother's Aadhaar",
+                "Child's School ID",
+                "Rice Card (BPL proof)",
+                "Bank details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "helpline": "1902",
+            "official_website": "https://jaganannaammavodi.ap.gov.in/",
+            "state_specific_notes": "One of the most comprehensive primary education support schemes in India.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://jaganannaammavodi.ap.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ]
+        },
+        {
+            "scheme_name": "NMMSS (National Means-cum-Merit Scholarship)",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "Classes 9-12 Students",
+            "keywords": "merit scholarship, middle school talent, nmmss, student stipends",
+            "short_description": "Scholarship for talented but underprivileged students from Class 9 to 12.",
+            "objective": "To award scholarships to meritorious students of economically weaker sections to arrest their drop out at class 8.",
+            "benefits": [
+                "\u20b912",
+                "000 per annum (\u20b91",
+                "000 per month) from Class 9 to 12."
+            ],
+            "eligibility": [
+                "Students in Class 9 who cleared Class 8 with 55% marks and qualifying exam; family income < \u20b93.5 Lakhs."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://scholarships.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://scholarships.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Central Sector Scheme of Scholarship",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "Colleges & University Students",
+            "keywords": "merit scholarship university, central sector govt fund, college stipends",
+            "short_description": "Merit scholarship for students in the top 20th percentile of Class 12.",
+            "objective": "To provide financial assistance to meritorious students from low-income families to meet their day-to-day expenses while pursuing higher studies.",
+            "benefits": [
+                "\u20b912",
+                "000 p.a. for Graduation",
+                "\u20b920",
+                "000 p.a. for Post-Graduation."
+            ],
+            "eligibility": [
+                "Above 80th percentile in Class 12 results; family income < \u20b94.5 Lakhs."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://scholarships.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://scholarships.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Prime Minister Research Fellowship (PMRF)",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "PhD Scholars",
+            "keywords": "research fund, phd fellowship, pmrf, science and tech research",
+            "short_description": "Fellowship for high-quality research in science and technology.",
+            "objective": "To attract the best talent into research in technical fields (IITs, IISc, IISERs).",
+            "benefits": [
+                "Fellowship ranging from \u20b970",
+                "000 to \u20b980",
+                "000 per month plus annual research grant of \u20b92 Lakhs."
+            ],
+            "eligibility": [
+                "Students in final year/completed B.Tech/M.Sc with high CGPA (8.0+) from recognized institutes."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://pmrf.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmrf.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "INSPIRE Scholarship",
+            "category": "Education",
+            "state": "National",
+            "beneficiary": "Science Students (B.Sc/M.Sc)",
+            "keywords": "science talent, dst inspire, scholarship for higher science, basic science fund",
+            "short_description": "Scholarship for Higher Education (SHE) under the INSPIRE program.",
+            "objective": "To attract talented youth to study basic and natural sciences at the college/university level.",
+            "benefits": [
+                "\u20b980",
+                "000 per year (\u20b960k cash + \u20b920k for summer projects)."
+            ],
+            "eligibility": [
+                "Top 1% in Class 12 board exams or top rankers in JEE/NEET pursuing Basic Sciences (B.Sc",
+                "M.Sc)."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://online-inspire.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://online-inspire.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Ayushman Bharat (PM-JAY)",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "Low-Income Households",
+            "keywords": "health insurance, free medical, ayushman bharat, 5 lakh cover",
+            "short_description": "World's largest government-funded health insurance scheme offering \u20b95 Lakh cover.",
+            "objective": "To provide financial protection against catastrophic health expenses for the bottom 40% of India's population.",
+            "benefits": [
+                "Cashless treatment up to \u20b95 Lakhs per family per year.",
+                "Covers 1,300+ medical procedures.",
+                "Includes pre and post-hospitalization costs.",
+                "Portability: Get treated in any empaneled hospital across India."
+            ],
+            "eligibility": [
+                "Families listed in SECC 2011 database; now expanded to all seniors 70+."
+            ],
+            "documents_required": [
+                "Ayushman Card/PM-JAY Letter",
+                "Aadhaar",
+                "Ration Card."
+            ],
+            "application_process": "Step 1: Check eligibility on the 'Am I Eligible' portal using mobile/HHD number.\nStep 2: If eligible, visit a PM-JAY empaneled hospital or CSC center.\nStep 3: Provide Aadhaar or Ration Card to the Ayushman Mitra.\nStep 4: Complete E-KYC verification using fingerprint or iris scan.\nStep 5: Receive your Ayushman Card immediately.\nStep 6: Use the card for cashless admission at any partner hospital.",
+            "faqs": "Q: Is there any family size limit? A: No, no limit on family size or age.",
+            "helpline": "14555",
+            "official_website": "https://pmjay.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmjay.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Jan Aushadhi Yojana",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "All Citizens",
+            "keywords": "generic medicine, cheap medicine, pmbi, medical shop govt",
+            "short_description": "Providing quality generic medicines at affordable prices through special outlets.",
+            "objective": "To reduce out-of-pocket expenses on medicines for the common man.",
+            "benefits": [
+                "Generic medicines priced 50% to 90% lower than branded equivalents."
+            ],
+            "eligibility": [
+                "Open to all citizens; anyone can buy from Jan Aushadhi Kendras."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "http://janaushadhi.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "http://janaushadhi.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "National Health Mission (NHM)",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "Rural & Urban Population",
+            "keywords": "public health, rural health care, reproductive health, nhm",
+            "short_description": "Consolidated mission for rural and urban healthcare delivery.",
+            "objective": "To provide universal access to equitable, affordable and quality health care services which are accountable and responsive to people's needs.",
+            "benefits": [
+                "Free medicine and diagnostic services in public health facilities",
+                "maternal and child health support."
+            ],
+            "eligibility": [
+                "All citizens",
+                "focus on rural poor."
+            ],
+            "official_website": "https://nhm.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://nhm.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Rashtriya Swasthya Bima Yojana (RSBY)",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "Unorganized Sector Workers",
+            "keywords": "worker health insurance, bpl health care, rsby card, migrant health",
+            "short_description": "Health insurance for BPL families and unorganized sector workers.",
+            "objective": "To provide financial protection to unorganized sector workers and their families in case of health issues requiring hospitalization.",
+            "benefits": [
+                "Health cover up to \u20b930",
+                "000 per family per year for a family of five."
+            ],
+            "eligibility": [
+                "BPL workers in the unorganized sector."
+            ],
+            "documents_required": [
+                "Smart Card (issued under RSBY)."
+            ],
+            "official_website": "https://www.india.gov.in/spotlight/rashtriya-swasthya-bima-yojana",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.india.gov.in/spotlight/rashtriya-swasthya-bima-yojana"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Mission Indradhanush",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "Children (under 2) & Pregnant Women",
+            "keywords": "vaccination, child immunization, free vaccine, polio measles vaccine",
+            "short_description": "Intense vaccination program to ensure full immunization for children.",
+            "objective": "To achieve full immunization coverage of all children and pregnant women by 2020 (and beyond).",
+            "benefits": [
+                "Free vaccination against 12 vaccine-preventable diseases (TB",
+                "Polio",
+                "Hepatitis",
+                "etc.)."
+            ],
+            "eligibility": [
+                "Children under 2 years and all pregnant women."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://mohfw.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://mohfw.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Swasthya Suraksha Yojana (PMSSY)",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "General Public",
+            "keywords": "aiims setup, health infrastructure, specialized medical care, pmssy",
+            "short_description": "Setting up medical institutes like AIIMS and upgrading state govt colleges.",
+            "objective": "Correcting regional imbalances in the availability of affordable/reliable tertiary healthcare services.",
+            "benefits": [
+                "Access to high-quality tertiary care (like AIIMS) and medical education."
+            ],
+            "eligibility": [
+                "General Public (for treatment); Students (for education via NEET)."
+            ],
+            "official_website": "https://pmssy.mohfw.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmssy.mohfw.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "National TB Elimination Program (NTEP)",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "TB Patients",
+            "keywords": "tb treatment, nikshay portal, free tb medicine, dots",
+            "short_description": "Free diagnosis and treatment for Tuberculosis in India.",
+            "objective": "To achieve a TB-free India by 2025.",
+            "benefits": [
+                "Free diagnostic tests",
+                "long-term medication (DOTS)",
+                "and \u20b9500/month nutritional support (Nikshay Poshan Yojana)."
+            ],
+            "eligibility": [
+                "Any person diagnosed with Tuberculosis."
+            ],
+            "helpline": "1800-11-6666",
+            "official_website": "https://nikshay.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://nikshay.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM-ABHIM",
+            "category": "Health",
+            "state": "National",
+            "beneficiary": "General Public",
+            "keywords": "health infrastructure, epidemic prep, digital health, pm-abhim",
+            "short_description": "PM Ayushman Bharat Health Infrastructure Mission.",
+            "objective": "To fill gaps in public health infrastructure and strengthen disease surveillance.",
+            "benefits": [
+                "Establishment of health labs",
+                "critical care hospital blocks",
+                "and health & wellness centers."
+            ],
+            "official_website": "https://pmabhim.mohfw.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmabhim.mohfw.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "eligibility": [
+                ""
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Pradhan Mantri Awas Yojana - Urban (PMAY-U)",
+            "category": "Housing",
+            "state": "National",
+            "beneficiary": "Urban Poor",
+            "keywords": "urban house, city home, pmay urban, home subsidy, low income housing",
+            "short_description": "Affordable housing for the urban poor through subsidies and direct aid.",
+            "objective": "To ensure 'Housing for All' in urban areas by providing pucca houses to all eligible families.",
+            "benefits": [
+                "Interest subsidy up to 6.5% on home loans",
+                "direct grant of \u20b91.5 Lakh for construction",
+                "and in-situ slum redevelopment."
+            ],
+            "eligibility": [
+                "EWS",
+                "LIG",
+                "and MIG families; beneficiary family should not own a pucca house in India."
+            ],
+            "documents_required": [
+                "Aadhaar Card",
+                "Income Certificate",
+                "Bank Details",
+                "Affidavit of non-ownership of house."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Can I apply if I already have land? A: Yes, under BLC (Beneficiary Led Construction) component.",
+            "helpline": "1800-11-3377",
+            "official_website": "https://pmay-urban.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmay-urban.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Pradhan Mantri Awas Yojana - Gramin (PMAY-G)",
+            "category": "Housing",
+            "state": "National",
+            "beneficiary": "Rural Poor",
+            "keywords": "rural house, village home, pmay gramin, construction grant, pmax",
+            "short_description": "Providing pucca houses with basic amenities to rural households.",
+            "objective": "To provide a pucca house with basic amenities to all houseless householders and those households living in kutcha and dilapidated houses.",
+            "benefits": [
+                "Direct grant of \u20b91.2 Lakh (Plains) or \u20b91.3 Lakh (Hilly/Difficult areas) for house construction."
+            ],
+            "eligibility": [
+                "Families listed in SECC 2011; focus on SC/ST",
+                "manual scavengers",
+                "and bonded laborers."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "Bank Account",
+                "MGNREGA Job Card Number",
+                "Swachh Bharat Mission Number."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "important_dates": "Phased implementation targeting specific completion years.",
+            "official_website": "https://pmayg.nic.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmayg.nic.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "CLSS (Credit Linked Subsidy Scheme)",
+            "category": "Housing",
+            "state": "National",
+            "beneficiary": "Middle Income Groups (MIG)",
+            "keywords": "home loan subsidy, clss, mortgage interest relief, middle class housing",
+            "short_description": "Interest subsidy on home loans for purchase/construction/extension of houses.",
+            "objective": "To expand institutional credit flow to the housing needs of urban poor and middle-income groups.",
+            "benefits": [
+                "Interest subsidy ranging from 3% to 6.5% for loans up to \u20b912 Lakhs."
+            ],
+            "eligibility": [
+                "Families with annual income up to \u20b918 Lakhs; first-time homebuyers only."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Is Aadhaar mandatory? A: Yes, for all family members.",
+            "official_website": "https://pmay-urban.gov.in/clss",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmay-urban.gov.in/clss"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "DDHAY (Deen Dayal Awas Yojana)",
+            "category": "Housing",
+            "state": "Haryana",
+            "beneficiary": "EWS & LIG families",
+            "keywords": "affordable plots, haryana housing, low cost land, housing for all haryana",
+            "short_description": "Affordable plotted housing policy for low and middle-income groups in Haryana.",
+            "objective": "To encourage the development of high density plotted colonies in low and medium potential towns of Haryana.",
+            "benefits": [
+                "Availability of smaller",
+                "affordable plots with subsidized development charges."
+            ],
+            "eligibility": [
+                "Income based; preference to Haryana residents."
+            ],
+            "state_specific_notes": "Implemented by the Haryana Town and Country Planning department.",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "#"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Rajiv Awas Yojana",
+            "category": "Housing",
+            "state": "National",
+            "beneficiary": "Slum Dwellers",
+            "keywords": "slum free india, urban renewal, ray housing, city slum redevelopment",
+            "short_description": "Scheme for a Slum-Free India by providing property rights and housing.",
+            "objective": "To bring existing slums within the formal system and enable them to avail of the same level of basic amenities.",
+            "benefits": [
+                "Financial support for in-situ redevelopment of slums and provision of civic infrastructure."
+            ],
+            "official_website": "https://mohua.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://mohua.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "eligibility": [
+                ""
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Affordable Rental Housing Complexes (ARHC)",
+            "category": "Housing",
+            "state": "National",
+            "beneficiary": "Urban Migrants & Labor",
+            "keywords": "rental housing, worker hostel, migrant home city, affordable rent",
+            "short_description": "Providing ease of living to urban migrants/poor through affordable rental housing.",
+            "objective": "To provide dignified living to urban migrants/poor near their workplace.",
+            "benefits": [
+                "Affordable rental units with basic amenities (water",
+                "electricity) managed by private/public entities."
+            ],
+            "eligibility": [
+                "Urban migrants and poor from EWS/LIG categories working in cities."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://arhc.mohua.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://arhc.mohua.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Double Bedroom Housing (Telangana)",
+            "category": "Housing",
+            "state": "Telangana",
+            "beneficiary": "BPL Families in TG",
+            "keywords": "2bhk scheme, telangana housing, free house ts, jagananna houses",
+            "short_description": "Providing \u20b95-\u20b98 Lakh worth high-quality 2BHK houses for free to poor families.",
+            "objective": "To provide dignified housing to the poor in Telangana without any cost to the beneficiary.",
+            "benefits": [
+                "Complete house of 560 sq.ft with 2 bedrooms",
+                "kitchen",
+                "and bathroom; no beneficiary contribution."
+            ],
+            "eligibility": [
+                "Resident of Telangana with a valid BPL food security card."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "Food Security Card",
+                "Photo."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://2bhk.telangana.gov.in/",
+            "state_specific_notes": "Largest dignity housing project in India.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://2bhk.telangana.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "YSR Jagananna Housing (AP)",
+            "category": "Housing",
+            "state": "Andhra Pradesh",
+            "beneficiary": "BPL Families in AP",
+            "keywords": "ap housing, navaratnalu, pedalandariki illu, house site distribution",
+            "short_description": "Distribution of house sites and financial aid for construction in AP.",
+            "objective": "To provide shelter to all poor families in Andhra Pradesh by distributing land and construction funds.",
+            "benefits": [
+                "Free house sites (land) and \u20b91.8 Lakh financial assistance for construction."
+            ],
+            "eligibility": [
+                "Residents of AP with White Ration Card (BPL)."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "Rice Card",
+                "Income Certificate."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://housing.ap.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://housing.ap.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Indira Gandhi National Old Age Pension (IGNOAPS)",
+            "category": "Senior Citizen",
+            "state": "National",
+            "beneficiary": "BPL Seniors (60+)",
+            "keywords": "old age pension, social security, govt pension poor, nsap",
+            "short_description": "Monthly pension for senior citizens belonging to BPL families.",
+            "objective": "To provide social security to elderly people who have little or no regular source of income.",
+            "benefits": [
+                "\u20b9200 - \u20b9500 per month (varies by age and state contribution)."
+            ],
+            "eligibility": [
+                "Citizens aged 60+ living below the poverty line."
+            ],
+            "documents_required": [
+                "BPL Proof",
+                "Age Proof (Aadhaar)",
+                "Bank Details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://nsap.nic.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://nsap.nic.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Vaya Vandana Yojana",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Senior Citizens (60+)",
+            "keywords": "lic pension, senior saving, assured return, retirement income",
+            "short_description": "Pension scheme for senior citizens with assured rate of return.",
+            "objective": "To protect elderly persons against a future fall in their interest income due to uncertain market conditions.",
+            "benefits": [
+                "Guaranteed 7.4% annual return for 10 years; monthly pension payouts."
+            ],
+            "eligibility": [
+                "Indian citizens aged 60 years and above."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "PAN Card",
+                "Bank Details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "important_dates": "Last date to join was March 31, 2023 (new phases may be announced).",
+            "official_website": "https://www.licindia.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.licindia.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Senior Citizen Savings Scheme (SCSS)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Senior Citizens (60+)",
+            "keywords": "post office saving, senior deposit, high interest saving, retirement fund",
+            "short_description": "Government-backed savings instrument with high interest for retirees.",
+            "objective": "To ensure a high rate of interest and capital security for senior citizens.",
+            "benefits": [
+                "Interest rate (8.2%)",
+                "quarterly interest payouts",
+                "tax benefits under 80C."
+            ],
+            "eligibility": [
+                "Individual aged 60+",
+                "or 55+ for retired defense personnel."
+            ],
+            "documents_required": [
+                "PAN",
+                "Aadhaar",
+                "Proof of Retirement (if under 60)."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.nsiindia.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nsiindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Rashtriya Vayoshri Yojana",
+            "category": "Senior Citizen",
+            "state": "National",
+            "beneficiary": "Seniors with Disabilities",
+            "keywords": "walking aids, hearing aids, free physical help seniors, alimco",
+            "short_description": "Free physical aids and assisted living devices for BPL senior citizens.",
+            "objective": "To provide senior citizens suffering from age-related disabilities with free devices to restore their body functions.",
+            "benefits": [
+                "Free Wheelchairs",
+                "Walking sticks",
+                "Hearing aids",
+                "Spectacles",
+                "and Dentures."
+            ],
+            "eligibility": [
+                "Senior citizens (60+) belonging to BPL category or monthly income < \u20b915",
+                "000."
+            ],
+            "documents_required": [
+                "Disability Certificate",
+                "BPL Proof",
+                "Aadhaar."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://socialjustice.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://socialjustice.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Varishtha Pension Bima Yojana",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Senior Citizens",
+            "keywords": "vpby, life long pension, guaranteed income senior",
+            "short_description": "Single premium pension scheme for senior citizens (handled by LIC).",
+            "objective": "To provide social security to elderly and an assured rate of return on their savings.",
+            "benefits": [
+                "Life-long pension based on the single premium amount; guaranteed 8-9% return."
+            ],
+            "eligibility": [
+                "Seniors aged 60 years and above."
+            ],
+            "official_website": "https://www.licindia.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.licindia.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Reverse Mortgage Loan Scheme",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Home-owning Seniors",
+            "keywords": "mortgage for senior, home asset cash, retirement loan",
+            "short_description": "Monthly income for seniors by mortgaging their residential property.",
+            "objective": "To help senior citizens convert their home equity into cash flow to meet daily expenses.",
+            "benefits": [
+                "Periodic payments from banks while continuing to live in the house; no repayment required during life."
+            ],
+            "eligibility": [
+                "60+ years (single) or 58+ years (couple); must own a house."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.nhb.org.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nhb.org.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Vayoshreshtha Samman",
+            "category": "Senior Citizen",
+            "state": "National",
+            "beneficiary": "Eminent Senior Citizens",
+            "keywords": "senior award, national honor elderly, ministry of social justice",
+            "short_description": "National awards for senior citizens and institutions for excellence.",
+            "objective": "To recognize the contribution made by senior citizens to society and the nation.",
+            "benefits": [
+                "Cash award",
+                "citation",
+                "and national recognition presented on Oct 1 (Intl Day of Older Persons)."
+            ],
+            "official_website": "https://socialjustice.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://socialjustice.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "eligibility": [
+                ""
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Annapurna Scheme",
+            "category": "Senior Citizen",
+            "state": "National",
+            "beneficiary": "Destitute Seniors",
+            "keywords": "free food seniors, rice for elderly, food security nsap",
+            "short_description": "10 kg of free food grains (rice/wheat) per month to eligible seniors.",
+            "objective": "To provide food security to those senior citizens who, though eligible, have remained uncovered under the NOAPS.",
+            "benefits": [
+                "10 kg of food grains free of cost every month."
+            ],
+            "eligibility": [
+                "Senior citizens (65+) not receiving NOAPS pension."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://nsap.nic.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://nsap.nic.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "MGNREGA (Rural Employment)",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Rural Households",
+            "keywords": "100 days work, rural employment guarantee, unskilled labor, village job card",
+            "short_description": "Guarantees 100 days of wage employment in a financial year to rural households.",
+            "objective": "To enhance livelihood security in rural areas by providing at least 100 days of guaranteed wage employment.",
+            "benefits": [
+                "Guaranteed wages for unskilled manual work; unemployment allowance if work is not provided within 15 days."
+            ],
+            "eligibility": [
+                "Adult members of rural households willing to do unskilled manual work."
+            ],
+            "documents_required": [
+                "Job Card (issued by Gram Panchayat)",
+                "Aadhaar Card",
+                "Bank Account."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: What kind of work? A: Water conservation, land development, rural connectivity.",
+            "important_dates": "Ongoing throughout the year; peak demand in non-harvest seasons.",
+            "helpline": "1800-110-707",
+            "official_website": "https://nrega.nic.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://nrega.nic.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Kaushal Vikas Yojana (PMKVY)",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Youth (15-45)",
+            "keywords": "skill training, certificate course, job training, youth employment, pmkvy",
+            "short_description": "Flagship skill certification scheme to enable youth to take up industry-relevant training.",
+            "objective": "To encourage and promote skill development by providing free short-term skill training and incentivizing them with reward money.",
+            "benefits": [
+                "Free skill training",
+                "assessment and certification",
+                "job placement support",
+                "and \u20b98",
+                "000 cash reward (in some versions)."
+            ],
+            "eligibility": [
+                "Indian youth (15-45 years) who are school/college dropouts or unemployed."
+            ],
+            "documents_required": [
+                "Aadhaar Card",
+                "Educational Certificates",
+                "Photo",
+                "Bank Details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.pmkvyofficial.org/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.pmkvyofficial.org/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "DDU-GKY",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Rural Youth",
+            "keywords": "rural skill, ddu-gky, placement training, village youth jobs",
+            "short_description": "Placement linked skill training program for rural poor youth.",
+            "objective": "To transform rural poor youth into an economically independent and globally relevant workforce.",
+            "benefits": [
+                "100% free residential/non-residential training",
+                "uniform",
+                "books",
+                "and guaranteed placement (min 70% candidates)."
+            ],
+            "eligibility": [
+                "Rural youth aged 15-35 years (up to 45 for SC/ST/Women/PWD); must have a BPL proof."
+            ],
+            "documents_required": [
+                "BPL Proof (Rice Card)",
+                "Aadhaar",
+                "Age Proof",
+                "Education Certificate."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://ddugky.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://ddugky.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Employment Generation Programme (PMEGP)",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Aspiring Entrepreneurs",
+            "keywords": "business loan subsidy, pmegp, startup fund, manufacturing loan",
+            "short_description": "Credit-linked subsidy scheme for setting up new micro-enterprises.",
+            "objective": "To generate employment opportunities in rural as well as urban areas through setting up of new self-employment projects.",
+            "benefits": [
+                "Subsidy ranging from 15% to 35% of the project cost; loans up to \u20b950 Lakhs (manufacturing) and \u20b920 Lakhs (service)."
+            ],
+            "eligibility": [
+                "Any individual above 18 years; at least VIII standard pass for large projects."
+            ],
+            "documents_required": [
+                "Detailed Project Report (DPR)",
+                "Caste Certificate",
+                "Academic Certificate",
+                "Aadhaar."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.kviconline.gov.in/pmegpeportal/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.kviconline.gov.in/pmegpeportal/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM SVANidhi",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Street Vendors",
+            "keywords": "street vendor loan, svanidhi, working capital, small business help",
+            "short_description": "Micro-credit facility for street vendors to restart their livelihoods.",
+            "objective": "To provide working capital loans to street vendors who were impacted by the pandemic.",
+            "benefits": [
+                "Interest-free working capital loan up to \u20b910",
+                "000 (1st term)",
+                "\u20b920",
+                "000 (2nd)",
+                "and \u20b950",
+                "000 (3rd); cashback on digital transactions."
+            ],
+            "eligibility": [
+                "Street vendors in urban areas with an ID card/Certificate of Vending."
+            ],
+            "documents_required": [
+                "Certificate of Vending",
+                "Aadhaar",
+                "Bank Details."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://pmsvanidhi.mohua.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://pmsvanidhi.mohua.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Skill India Mission",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Unskilled & Semi-skilled",
+            "keywords": "skill mission, national skill dev, job ready training, vocational training",
+            "short_description": "Umbrella program to coordinate all skill development efforts across India.",
+            "objective": "To empower the youth of the country with skill sets which make them more employable and productive in their work environment.",
+            "benefits": [
+                "Access to 40+ sectors and thousands of training centers; recognized NSDC certification."
+            ],
+            "official_website": "https://www.skillindia.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.skillindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "eligibility": [
+                ""
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "National Apprenticeship Promotion Scheme (NAPS)",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "Apprentices & Students",
+            "keywords": "apprenticeship, industry training, skill development, naps govt fund",
+            "short_description": "Promoting apprenticeship by sharing cost of stipend with employers.",
+            "objective": "To promote apprenticeship training and to increase the engagement of apprentices by sharing the stipend cost.",
+            "benefits": [
+                "Hands-on industry experience; 25% of prescribed stipend (up to \u20b91500 per month) reimbursed by govt to the employer."
+            ],
+            "eligibility": [
+                "Students who have completed ITI",
+                "Diploma",
+                "or Degree."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.apprenticeshipindia.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.apprenticeshipindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Atmanirbhar Bharat Rojgar Yojana",
+            "category": "Employment",
+            "state": "National",
+            "beneficiary": "New Employees & Employers",
+            "keywords": "pf subsidy, job creation incentive, abry, employment boost",
+            "short_description": "Incentivizing employers for creation of new employment during recovery.",
+            "objective": "To boost employment in the formal sector and incentivize creation of new employment opportunities.",
+            "benefits": [
+                "Government pays the 12% employee share and 12% employer share of EPF for new employees for 2 years."
+            ],
+            "eligibility": [
+                "Employees earning less than \u20b915",
+                "000 per month in establishments registered with EPFO."
+            ],
+            "official_website": "https://www.epfindia.gov.in/",
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": false,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.epfindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Jan Dhan Yojana",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Unbanked Citizens",
+            "keywords": "zero balance account, bank for all, jan dhan, banking inclusion",
+            "short_description": "Ensuring access to financial services (banking/savings/insurance) for all.",
+            "objective": "To bring the unbanked population into the formal banking system.",
+            "benefits": [
+                "Zero-balance account",
+                "RuPay debit card",
+                "\u20b92 Lakh accidental insurance",
+                "\u20b910",
+                "000 overdraft facility."
+            ],
+            "eligibility": [
+                "Any Indian citizen above 10 years who doesn't have a bank account."
+            ],
+            "documents_required": [
+                "Aadhaar Card (preferred)",
+                "Voter ID",
+                "or other government ID."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: Is there a minimum balance? A: No, it is a zero-balance account.",
+            "helpline": "1800-11-0001",
+            "official_website": "https://www.pmjdy.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.pmjdy.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Atal Pension Yojana (APY)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Unorganized Sector Workers",
+            "keywords": "guaranteed pension, old age security, apy, retirement fund",
+            "short_description": "Pension scheme focusing on workers in the unorganized sector.",
+            "objective": "To provide a social security net for the poor and underprivileged in the unorganized sector.",
+            "benefits": [
+                "Guaranteed monthly pension of \u20b91",
+                "000",
+                "\u20b92",
+                "000",
+                "\u20b93",
+                "000",
+                "\u20b94",
+                "000 or \u20b95",
+                "000 from age 60."
+            ],
+            "eligibility": [
+                "Indian citizens aged 18-40 years with a bank account; should not be income tax payers."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "Bank Account",
+                "Mobile Number."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "important_dates": "Pension starts after reaching 60 years of age.",
+            "official_website": "https://www.npscra.nsdl.co.in/scheme-details.php",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.npscra.nsdl.co.in/scheme-details.php"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Jeevan Jyoti Bima Yojana (PMJJBY)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "All Bank Account Holders",
+            "keywords": "life insurance, cheap bima, pmjjby, family protection",
+            "short_description": "One-year life insurance scheme, renewable from year to year.",
+            "objective": "To provide life insurance coverage at a very low cost to the masses.",
+            "benefits": [
+                "\u20b92 Lakh life cover for death due to any reason."
+            ],
+            "eligibility": [
+                "Citizens aged 18-50 years with a bank account."
+            ],
+            "documents_required": [
+                "Auto-debit consent form",
+                "Aadhaar."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: What is the premium? A: \u20b9436 per annum.",
+            "official_website": "https://jansuraksha.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://jansuraksha.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Suraksha Bima Yojana (PMSBY)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "All Bank Account Holders",
+            "keywords": "accident insurance, pmsby, cheap medical insurance, injury cover",
+            "short_description": "Accidental insurance scheme, renewable from year to year.",
+            "objective": "To provide affordable accidental death and disability insurance to the common man.",
+            "benefits": [
+                "\u20b92 Lakh for accidental death or total disability; \u20b91 Lakh for partial disability."
+            ],
+            "eligibility": [
+                "Citizens aged 18-70 years with a bank account."
+            ],
+            "documents_required": [
+                "Auto-debit consent",
+                "Aadhaar."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "faqs": "Q: What is the annual premium? A: \u20b920 per annum.",
+            "official_website": "https://jansuraksha.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://jansuraksha.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Kisan Vikas Patra (KVP)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "All Citizens",
+            "keywords": "money double, long term saving, kvp, safe investment",
+            "short_description": "Post office savings scheme that doubles your money in fixed period.",
+            "objective": "To promote long-term savings among citizens through a secure government instrument.",
+            "benefits": [
+                "Money doubles in 115 months (approx 9.5 years); fully safe; can be used as collateral."
+            ],
+            "eligibility": [
+                "Any Indian adult citizen; joint accounts also allowed."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.nsiindia.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nsiindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "Public Provident Fund (PPF)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "All Citizens",
+            "keywords": "tax saving, ppf, retirement fund, long term deposit",
+            "short_description": "Popular long-term savings-cum-tax-saving instrument.",
+            "objective": "To mobilize small savings by offering an investment with reasonable returns and tax benefits.",
+            "benefits": [
+                "Risk-free returns (7.1%)",
+                "tax-free interest",
+                "and deduction under Section 80C."
+            ],
+            "eligibility": [
+                "Any Indian citizen can open a PPF account."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "PAN",
+                "Photo",
+                "Nomination form."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.nsiindia.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nsiindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "National Savings Certificate (NSC)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Individuals",
+            "keywords": "nsc, tax saver bond, fixed deposit govt, safe saving",
+            "short_description": "Fixed income savings scheme for mid-income investors.",
+            "objective": "To encourage small savings and provide a tax-advantaged safe investment option.",
+            "benefits": [
+                "7.7% interest rate; 5-year lock-in; tax deduction under Section 80C."
+            ],
+            "eligibility": [
+                "Indian residents (NRIs excluded)."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://www.nsiindia.gov.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://www.nsiindia.gov.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "documents_required": [
+                ""
+            ],
+            "exclusions": [
+                ""
+            ]
+        },
+        {
+            "scheme_name": "PM Shram Yogi Maandhan (PM-SYM)",
+            "category": "Finance",
+            "state": "National",
+            "beneficiary": "Unorganized Workers",
+            "keywords": "pension for workers, rickshaw puller pension, domestic worker fund, pm-sym",
+            "short_description": "Social security pension for unorganized sector workers.",
+            "objective": "To provide old age protection to unorganized workers who earn less than \u20b915,000 per month.",
+            "benefits": [
+                "Guaranteed \u20b93",
+                "000 monthly pension after attaining age 60."
+            ],
+            "eligibility": [
+                "Unorganized workers aged 18-40 years; monthly income <= \u20b915",
+                "000."
+            ],
+            "documents_required": [
+                "Aadhaar",
+                "Bank Account (Jan Dhan preferred)."
+            ],
+            "application_process": "Step 1: Gather required documents like Aadhaar, Bank Details, and ID proof.\nStep 2: Visit the official portal or your nearest authorized center.\nStep 3: Register/Login using your mobile number or Aadhaar.\nStep 4: Fill in the application form accurately with personal and professional details.\nStep 5: Upload the scanned copies of necessary documents.\nStep 6: Submit the application and save the registration ID for tracking.",
+            "official_website": "https://maandhan.in/",
+            "how_to_check_status": "Visit the official portal and use 'Track Application' with your Reg ID or Aadhaar.",
+            "umang_available": true,
+            "csc_available": true,
+            "sources": [
+                {
+                    "title": "Official Portal",
+                    "link": "https://maandhan.in/"
+                },
+                {
+                    "title": "myScheme Page",
+                    "link": "https://www.myscheme.gov.in/"
+                }
+            ],
+            "exclusions": [
+                ""
+            ]
+        }
+    ]
+}
